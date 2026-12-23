@@ -85,12 +85,6 @@ Key columns include:
 - Dashboard Design
 - Business Data Interpretation
 
-## 📷 Dashboard Preview
-
-Add your dashboard screenshot here:
-
-`![Adidas Sales Dashboard](Dashboard.png)`
-
 ## 🚀 How to Use
 
 1. Clone or download this repository.
